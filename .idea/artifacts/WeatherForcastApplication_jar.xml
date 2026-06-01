@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="WeatherForcastApplication:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/WeatherForcastApplication_jar</output-path>
+    <root id="archive" name="WeatherForcastApplication.jar">
+      <element id="module-output" name="WeatherForcastApplication" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/json-simple-1.1.1.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
